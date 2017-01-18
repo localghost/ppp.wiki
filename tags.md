@@ -1,6 +1,10 @@
 # ppp-inline
 
-Include JSON object from specified JSON file into enclosing object.
+Merge JSON object from specified JSON file into enclosing object.
+
+* Referenced file must be a valid JSON file.
+* Tag's value can be a single path or an array of paths.
+* Merged object can use the special tags as well.
 
 ## Example
 
